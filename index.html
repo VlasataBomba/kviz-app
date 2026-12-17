@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Kvíz pro Android</title>
+<link rel="icon" href="ikona.svg">
+<style>
+:root{--list:#fefefc;--ctverec:#dfe9f3;--okraj:#f08a8a;--inkoust:#1f3c88;--na:#fff;--pismo:#1c2333;--tlumeny:#5a6478;--zluta:#ffe45c;--modra:#a9dcff;--ruzova:#ffb3d1;--oranzova:#ffc98a}
+@media(prefers-color-scheme:dark){:root{--list:#121315;--ctverec:#1f2227;--okraj:#7a3535;--inkoust:#8db4e8;--na:#0e1a2b;--pismo:#edebe6;--tlumeny:#a19c93;--zluta:#6a5b0e;--modra:#1e5378;--ruzova:#7a2c52;--oranzova:#7a4a17}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--pismo);font:17px/1.5 system-ui,sans-serif;background:var(--list) linear-gradient(var(--ctverec) 1px,transparent 1px) 0 0/22px 22px;background-image:linear-gradient(var(--ctverec) 1px,transparent 1px),linear-gradient(90deg,var(--ctverec) 1px,transparent 1px)}
+main{max-width:620px;margin:0 auto;min-height:100vh;padding:28px 20px 56px 28px;border-left:2px solid var(--okraj);margin-left:max(14px,calc(50vw - 310px))}
+h1,h2{font-family:"Noto Serif",Georgia,serif;line-height:1.15}
+h1{font-size:54px;margin:0;color:var(--inkoust)}
+h2{font-size:24px;margin:44px 0 14px;width:fit-content;padding:0 14px 0 4px;margin-left:-4px;background:linear-gradient(var(--b),var(--b)) 0 70%/100% 62% no-repeat}
+p{margin:10px 0}
+.stahnout{display:block;margin:24px 0 8px;padding:16px;text-align:center;font-weight:700;font-size:19px;background:var(--inkoust);color:var(--na);border-radius:3px;text-decoration:none}
+.stahnout:focus-visible,a:focus-visible{outline:3px solid var(--okraj);outline-offset:3px}
+.male{color:var(--tlumeny);font-size:15px}
+a{color:var(--inkoust)}
+ol,ul{list-style:none;padding:0;margin:0}
+li{display:flex;gap:14px;margin:14px 0}
+li>span:last-child{flex:1;min-width:0}
+.k{flex:none;width:30px;height:30px;border:2px solid var(--inkoust);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--inkoust)}
+.o{background:#f2f4f7;color:#1c2333}.n{background:#ffd166;color:#1c2333}.ch{background:#ff8a80;color:#1c2333}
+.t::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--inkoust)}
+.qr{display:none}
+@media(min-width:800px){.qr{display:block;margin:24px 0}.qr img{width:190px;height:190px;display:block;background:#fff;image-rendering:pixelated}}
+</style>
+</head>
+<body>
+<main>
+<h1>Kvíz</h1>
+<p>Podržíš hlasitost dolů a vedle hodin se ukáže, jak by na otázku s možnostmi odpověděla AI. Ťuknutím na kolečko zobrazíš vysvětlení.</p>
+<a class="stahnout" href="kviz.apk" download>Stáhnout pro Android</a>
+<p class="male">Android 14 a novější, na iPhone to není. Vyzkoušené zatím jen na Redmi Note 15 Pro.</p>
+<div class="qr"><img src="qr.png" alt="QR kód s odkazem na tuhle stránku"><p class="male">Namiř na to foťák v mobilu.</p></div>
+<p><strong>Je to na procvičování a kontrolu vlastních odpovědí, ne na testy na známky.</strong> AI se taky plete.</p>
+
+<h2 style="--b:var(--zluta)">Instalace</h2>
+<ol>
+<li><span class="k">1</span><span>Stáhni soubor a otevři ho. Telefon se zeptá, jestli smí prohlížeč instalovat aplikace. Povol to.</span></li>
+<li><span class="k">2</span><span>Play Protect může varovat, protože appka není z Obchodu Play a chce přístup k usnadnění. Instaluj, jen když věříš tomu, kdo ti odkaz poslal.</span></li>
+<li><span class="k">3</span><span>Otevři Kvíz, vyber AI a vlož <strong>svůj vlastní</strong> klíč. Tlačítko „Kde klíč vzít“ otevře správnou stránku.</span></li>
+<li><span class="k">4</span><span>V usnadnění zapni Kvíz. Když to Android zablokuje, jdi do info o aplikaci, vpravo nahoře ⋮ → Povolit omezená nastavení, a zkus to znovu.</span></li>
+<li><span class="k">5</span><span>V info o aplikaci nastav baterii na Bez omezení, jinak telefon Kvíz časem uspí.</span></li>
+<li><span class="k">6</span><span>Když kolečko překrývá hodiny, posuň ho v části Poloha kolečka.</span></li>
+</ol>
+
+<h2 style="--b:var(--modra)">Co znamená kolečko</h2>
+<ul>
+<li><span class="k"></span><span>přemýšlí</span></li>
+<li><span class="k t"></span><span>rychlé modely se neshodly, ptá se silnějšího</span></li>
+<li><span class="k o">B</span><span>odpověď, modely se shodly</span></li>
+<li><span class="k n">C</span><span>odpověď, ale nejistá</span></li>
+<li><span class="k ch">!</span><span>chyba</span></li>
+</ul>
+
+<h2 style="--b:var(--ruzova)">Klíč a peníze</h2>
+<p>Gemini má klíč zdarma s denním limitem. Claude a ChatGPT se platí z tvého kreditu. Google i Anthropic chtějí, aby uživateli klíče bylo aspoň 18 let.</p>
+<p>Klíč nikomu neposílej. Je uložený jen v tvém telefonu a appka ho používá jen k dotazům na danou AI.</p>
+
+<h2 style="--b:var(--oranzova)">Co appka posílá</h2>
+<p>Když podržíš hlasitost dolů, vyfotí se obrazovka a snímek jde přímo vybrané AI. Když neodpoví a máš uložený klíč i k jiné, dostane ho ta. Jindy appka nefotí. S bezplatným klíčem Gemini může Google snímky použít k trénování, takže nefoť nic osobního.</p>
+<p>Jednou denně si stáhne kurz dolaru z ČNB. Nic jiného nikam neposílá.</p>
+
+<h2 style="--b:var(--zluta)">Nová verze</h2>
+<p>Stáhni ji tady znovu a nainstaluj přes starou. Nastavení i klíč zůstanou.</p>
+</main>
+</body>
+</html>
