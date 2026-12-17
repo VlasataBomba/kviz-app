@@ -25,7 +25,7 @@ ol,ul{list-style:none;padding:0;margin:0}
 li{display:flex;gap:14px;margin:14px 0}
 li>span:last-child{flex:1;min-width:0}
 .k{flex:none;width:30px;height:30px;border:2px solid var(--inkoust);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--inkoust)}
-.o{background:#f2f4f7;color:#1c2333}.n{background:#ffd166;color:#1c2333}.ch{background:#ff8a80;color:#1c2333}
+.o{background:#f2f4f7;color:#1c2333}.n{background:#ffd166;color:#1c2333}.c{background:#8ec5ff;color:#1c2333}.ch{background:#ff8a80;color:#1c2333}
 .t::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--inkoust)}
 .qr{display:none}
 @media(min-width:800px){.qr{display:block;margin:24px 0}.qr img{width:190px;height:190px;display:block;background:#fff;image-rendering:pixelated}}
@@ -34,7 +34,7 @@ li>span:last-child{flex:1;min-width:0}
 <body>
 <main>
 <h1>Kvíz</h1>
-<p>Podržíš hlasitost dolů a vedle hodin se ukáže, jak by na otázku s možnostmi odpověděla AI. Ťuknutím na kolečko zobrazíš vysvětlení.</p>
+<p>Podržíš hlasitost dolů a vedle hodin se ukáže, jak by na otázku odpověděla AI. Ťuknutím na kolečko zobrazíš vysvětlení.</p>
 <a class="stahnout" href="kviz.apk" download>Stáhnout pro Android</a>
 <p class="male">Android 14 a novější, na iPhone to není. Vyzkoušené zatím jen na Redmi Note 15 Pro.</p>
 <div class="qr"><img src="qr.png" alt="QR kód s odkazem na tuhle stránku"><p class="male">Namiř na to foťák v mobilu.</p></div>
@@ -42,13 +42,18 @@ li>span:last-child{flex:1;min-width:0}
 
 <h2 style="--b:var(--zluta)">Instalace</h2>
 <ol>
-<li><span class="k">1</span><span>Stáhni soubor a otevři ho. Telefon se zeptá, jestli smí prohlížeč instalovat aplikace. Povol to.</span></li>
-<li><span class="k">2</span><span>Play Protect může varovat, protože appka není z Obchodu Play a chce přístup k usnadnění. Instaluj, jen když věříš tomu, kdo ti odkaz poslal.</span></li>
-<li><span class="k">3</span><span>Otevři Kvíz, vyber AI a vlož <strong>svůj vlastní</strong> klíč. Tlačítko „Kde klíč vzít“ otevře správnou stránku.</span></li>
-<li><span class="k">4</span><span>V usnadnění zapni Kvíz. Když to Android zablokuje, jdi do info o aplikaci, vpravo nahoře ⋮ → Povolit omezená nastavení, a zkus to znovu.</span></li>
-<li><span class="k">5</span><span>V info o aplikaci nastav baterii na Bez omezení, jinak telefon Kvíz časem uspí.</span></li>
-<li><span class="k">6</span><span>Když kolečko překrývá hodiny, posuň ho v části Poloha kolečka.</span></li>
+<li><span class="k">1</span><span>Stáhni soubor, otevři ho a povol prohlížeči instalaci. Play Protect může varovat, protože appka není z Obchodu Play a chce přístup k usnadnění. Instaluj, jen když věříš tomu, kdo ti odkaz poslal.</span></li>
+<li><span class="k">2</span><span>Otevři Kvíz. Provede tě třemi kroky: klíč k AI, usnadnění a běh na pozadí. U každého má tlačítko, které otevře správné místo.</span></li>
 </ol>
+<p>Tohle se dělá jen jednou. Další verze už nainstaluješ jedním tlačítkem přímo v Kvízu a všechno nastavení zůstane.</p>
+<p class="male">Nejde Kvíz v usnadnění zapnout? V info o aplikaci dej vpravo nahoře ⋮ → Povolit omezená nastavení a zkus to znovu. Android to chce u všech appek mimo Obchod Play.</p>
+
+<h2 style="--b:var(--oranzova)">Jak na to</h2>
+<ul>
+<li><span class="k">▼</span><span><strong>Podrž hlasitost dolů:</strong> vyhodnotí, co je na displeji. Otázky s možnostmi i ty, kde se odpověď píše. Tu si ťuknutím na kolečko zkopíruješ.</span></li>
+<li><span class="k">▲</span><span><strong>Podrž hlasitost nahoru:</strong> uloží část otázky, která se na displej nevejde. Posuň stránku, ulož další a u poslední podrž hlasitost dolů. Vyhodnotí se dohromady.</span></li>
+<li><span class="k">↕</span><span>Kam se kolečko kreslí, nastavíš v části Poloha kolečka, klidně přes celý displej.</span></li>
+</ul>
 
 <h2 style="--b:var(--modra)">Co znamená kolečko</h2>
 <ul>
@@ -56,6 +61,8 @@ li>span:last-child{flex:1;min-width:0}
 <li><span class="k t"></span><span>rychlé modely se neshodly, ptá se silnějšího</span></li>
 <li><span class="k o">B</span><span>odpověď, modely se shodly</span></li>
 <li><span class="k n">C</span><span>odpověď, ale nejistá</span></li>
+<li><span class="k o">✎</span><span>odpověď k napsání, ťukni a zkopíruj ji</span></li>
+<li><span class="k c">2</span><span>uložené části dlouhé otázky</span></li>
 <li><span class="k ch">!</span><span>chyba</span></li>
 </ul>
 
@@ -64,11 +71,11 @@ li>span:last-child{flex:1;min-width:0}
 <p>Klíč nikomu neposílej. Je uložený jen v tvém telefonu a appka ho používá jen k dotazům na danou AI.</p>
 
 <h2 style="--b:var(--oranzova)">Co appka posílá</h2>
-<p>Když podržíš hlasitost dolů, vyfotí se obrazovka a snímek jde přímo vybrané AI. Když neodpoví a máš uložený klíč i k jiné, dostane ho ta. Jindy appka nefotí. S bezplatným klíčem Gemini může Google snímky použít k trénování, takže nefoť nic osobního.</p>
-<p>Jednou denně si stáhne kurz dolaru z ČNB. Nic jiného nikam neposílá.</p>
+<p>Obrazovka se vyfotí, jen když podržíš hlasitost. Snímek jde přímo vybrané AI. Když neodpoví a máš uložený klíč i k jiné, dostane ho ta. S bezplatným klíčem Gemini může Google snímky použít k trénování, takže nefoť nic osobního.</p>
+<p>Po otevření se podívá na tuhle stránku, jestli není nová verze, a jednou denně si stáhne kurz dolaru z ČNB. Nic jiného nikam neposílá.</p>
 
 <h2 style="--b:var(--zluta)">Nová verze</h2>
-<p>Stáhni ji tady znovu a nainstaluj přes starou. Nastavení i klíč zůstanou.</p>
+<p>Kvíz ti ji po otevření sám nabídne. Kdo má úplně první verzi bez tohohle tlačítka, stáhne tuhle naposledy ručně a nainstaluje ji přes starou. Povolení, klíč i nastavení zůstanou.</p>
 </main>
 </body>
 </html>
