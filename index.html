@@ -25,7 +25,7 @@ ol,ul{list-style:none;padding:0;margin:0}
 li{display:flex;gap:14px;margin:14px 0}
 li>span:last-child{flex:1;min-width:0}
 .k{flex:none;width:30px;height:30px;border:2px solid var(--inkoust);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--inkoust)}
-.o{background:#f2f4f7;color:#1c2333}
+.o{background:#f2f4f7;color:#1c2333;border:3px solid #9aa3af}.n{border-color:#d0ae6a}.c{border-color:#8fafd6}.ch{border-color:#d0948e}
 .t::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--inkoust)}
 .qr{display:none}
 @media(min-width:800px){.qr{display:block;margin:24px 0}.qr img{width:190px;height:190px;display:block;background:#fff;image-rendering:pixelated}}
@@ -34,7 +34,7 @@ li>span:last-child{flex:1;min-width:0}
 <body>
 <main>
 <h1>Kvíz</h1>
-<p>Podržíš hlasitost dolů a vedle hodin se ukáže, jak by na otázku odpověděla AI. Ťuknutím na kolečko zobrazíš vysvětlení. Když je odpověď nejistá, je tam žlutě.</p>
+<p>Podržíš hlasitost dolů a vedle hodin se ukáže, jak by na otázku odpověděla AI. Ťuknutím na písmeno zobrazíš vysvětlení.</p>
 <a class="stahnout" href="kviz.apk" download>Stáhnout pro Android</a>
 <p class="male">Android 14 a novější, na iPhone to není. Vyzkoušené zatím jen na Redmi Note 15 Pro.</p>
 <div class="qr"><img src="qr.png" alt="QR kód s odkazem na tuhle stránku"><p class="male">Namiř na to foťák v mobilu.</p></div>
@@ -60,9 +60,18 @@ li>span:last-child{flex:1;min-width:0}
 <li><span class="k"></span><span>přemýšlí</span></li>
 <li><span class="k t"></span><span>rychlé modely se neshodly, ptá se silnějšího</span></li>
 <li><span class="k o">B</span><span>odpověď</span></li>
-<li><span class="k o">✎</span><span>odpověď k napsání, ťukni a zkopíruj ji</span></li>
-<li><span class="k o">2</span><span>uložené části dlouhé otázky</span></li>
-<li><span class="k o">!</span><span>chyba</span></li>
+<li><span class="k o n">C</span><span>odpověď, ale nejistá</span></li>
+<li><span class="k o">✎</span><span>odpověď k napsání, krátká se ukáže celá. Ťuknutím ji zkopíruješ, podržením uvidíš vysvětlení</span></li>
+<li><span class="k o c">2</span><span>uložené části dlouhé otázky</span></li>
+<li><span class="k o ch">!</span><span>chyba</span></li>
+</ul>
+
+<h2 style="--b:var(--zluta)">Učení</h2>
+<p>V Kvízu si můžeš zapnout:</p>
+<ul>
+<li><span class="k">1</span><span><strong>Ukládat otázky:</strong> Kvíz tě z nich pak vyzkouší a co nevíš, se vrací.</span></li>
+<li><span class="k">2</span><span><strong>Nejdřív nápověda:</strong> místo odpovědi se ukáže ? a nápověda, odpověď až na další ťuknutí.</span></li>
+<li><span class="k">3</span><span><strong>Vysvětli víc:</strong> tlačítko, které odpověď rozebere krok za krokem.</span></li>
 </ul>
 
 <h2 style="--b:var(--ruzova)">Klíč a peníze</h2>
@@ -71,7 +80,7 @@ li>span:last-child{flex:1;min-width:0}
 
 <h2 style="--b:var(--oranzova)">Co appka posílá</h2>
 <p>Obrazovka se vyfotí, jen když podržíš hlasitost. Snímek jde přímo vybrané AI. Když neodpoví a máš uložený klíč i k jiné, dostane ho ta. S bezplatným klíčem Gemini může Google snímky použít k trénování, takže nefoť nic osobního.</p>
-<p>Po otevření se podívá na tuhle stránku, jestli není nová verze, a jednou denně si stáhne kurz dolaru z ČNB. Nic jiného nikam neposílá.</p>
+<p>Po otevření se podívá na tuhle stránku, jestli není nová verze, a jednou denně si stáhne kurz dolaru z ČNB. Nic jiného nikam neposílá. Uložené otázky zůstávají jen v telefonu.</p>
 
 <h2 style="--b:var(--zluta)">Nová verze</h2>
 <p>Kvíz ti ji po otevření sám nabídne. Kdo má úplně první verzi bez tohohle tlačítka, stáhne tuhle naposledy ručně a nainstaluje ji přes starou. Povolení, klíč i nastavení zůstanou.</p>
