@@ -34,7 +34,7 @@ li>span:last-child{flex:1;min-width:0}
 <body>
 <main>
 <h1>Kvíz a soukromí</h1>
-<p class="male">Zásady ochrany osobních údajů aplikace Kvíz pro Android (cz.kviz). Platí od 18. 12. 2026.</p>
+<p class="male">Zásady ochrany osobních údajů aplikace Kvíz pro Android (cz.kviz). Platí od 18. 12. 2026, doplněno o fotky zápisků a sdílení otázek.</p>
 
 <h2 style="--b:var(--zluta)">Krátce</h2>
 <p>Kvíz nemá žádný vlastní server. Vývojář od tebe nedostává žádná data, nic neprodává, nemá reklamy ani analytiku.</p>
@@ -43,13 +43,16 @@ li>span:last-child{flex:1;min-width:0}
 <p>Obrazovka se vyfotí jen ve chvíli, kdy podržíš tlačítko hlasitosti. Snímek jde šifrovaným spojením přímo AI službě, kterou si v appce vybereš (Google Gemini, Anthropic Claude nebo OpenAI ChatGPT), a to s tvým vlastním klíčem. Když máš zapnutou zálohu a vybraná AI neodpoví, dostane snímek jiná AI, ke které máš uložený klíč. Kvíz snímky v telefonu neukládá.</p>
 <p>Co se se snímkem děje u AI služby, řídí její pravidla: <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. S bezplatným klíčem Gemini může Google snímky použít ke zlepšování svých modelů, proto nefoť nic osobního.</p>
 
+<h2 style="--b:var(--zluta)">Fotky zápisků</h2>
+<p>Když si necháš udělat otázky ze zápisků, appka uvidí jen fotky, které sama vybereš v systémovém výběru (nejvýš 5). Pošle je stejně jako snímek obrazovky vybrané AI a nikde je neukládá.</p>
+
 <h2 style="--b:var(--ruzova)">Služba usnadnění</h2>
 <p>Kvíz používá službu usnadnění (AccessibilityService) jen ke dvěma věcem: pozná podržení tlačítek hlasitosti a pořídí snímek obrazovky. Text na obrazovce nečte a nic dalšího přes ni nezjišťuje. Než ji zapneš, appka to sama vysvětlí a požádá o souhlas.</p>
 
 <h2 style="--b:var(--oranzova)">Co zůstává v telefonu</h2>
 <ul>
 <li><span class="k">1</span><span><strong>Klíče k AI:</strong> jen v soukromém úložišti appky, záloha appky je vypnutá.</span></li>
-<li><span class="k">2</span><span><strong>Uložené otázky</strong> (jen když si ukládání zapneš): znění otázek a odpovědí k procvičování. Smažeš je v appce nebo odinstalováním.</span></li>
+<li><span class="k">2</span><span><strong>Uložené otázky</strong> (jen když si ukládání zapneš): znění otázek a odpovědí k procvičování. Smažeš je v appce nebo odinstalováním. Sadu otázek jednoho předmětu můžeš sama poslat kamarádovi jako soubor, tvoje skóre v ní není.</span></li>
 <li><span class="k">3</span><span><strong>Nastavení a počítadlo dotazů</strong> pro přehled spotřeby.</span></li>
 </ul>
 
