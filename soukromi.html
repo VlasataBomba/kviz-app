@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Kvíz – ochrana soukromí</title>
+<link rel="icon" href="ikona.svg">
+<style>
+:root{--list:#fefefc;--ctverec:#dfe9f3;--okraj:#f08a8a;--inkoust:#1f3c88;--na:#fff;--pismo:#1c2333;--tlumeny:#5a6478;--zluta:#ffe45c;--modra:#a9dcff;--ruzova:#ffb3d1;--oranzova:#ffc98a}
+@media(prefers-color-scheme:dark){:root{--list:#121315;--ctverec:#1f2227;--okraj:#7a3535;--inkoust:#8db4e8;--na:#0e1a2b;--pismo:#edebe6;--tlumeny:#a19c93;--zluta:#6a5b0e;--modra:#1e5378;--ruzova:#7a2c52;--oranzova:#7a4a17}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--pismo);font:17px/1.5 system-ui,sans-serif;background:var(--list) linear-gradient(var(--ctverec) 1px,transparent 1px) 0 0/22px 22px;background-image:linear-gradient(var(--ctverec) 1px,transparent 1px),linear-gradient(90deg,var(--ctverec) 1px,transparent 1px)}
+main{max-width:620px;margin:0 auto;min-height:100vh;padding:28px 20px 56px 28px;border-left:2px solid var(--okraj);margin-left:max(14px,calc(50vw - 310px))}
+h1,h2{font-family:"Noto Serif",Georgia,serif;line-height:1.15}
+h1{font-size:54px;margin:0;color:var(--inkoust)}
+h2{font-size:24px;margin:44px 0 14px;width:fit-content;padding:0 14px 0 4px;margin-left:-4px;background:linear-gradient(var(--b),var(--b)) 0 70%/100% 62% no-repeat}
+p{margin:10px 0}
+.stahnout{display:block;margin:24px 0 8px;padding:16px;text-align:center;font-weight:700;font-size:19px;background:var(--inkoust);color:var(--na);border-radius:3px;text-decoration:none}
+.stahnout:focus-visible,a:focus-visible{outline:3px solid var(--okraj);outline-offset:3px}
+.male{color:var(--tlumeny);font-size:15px}
+a{color:var(--inkoust)}
+ol,ul{list-style:none;padding:0;margin:0}
+li{display:flex;gap:14px;margin:14px 0}
+li>span:last-child{flex:1;min-width:0}
+.k{flex:none;width:30px;height:30px;border:2px solid var(--inkoust);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--inkoust)}
+.o{background:#f2f4f7;color:#1c2333;border:3px solid #9aa3af}.n{border-color:#d0ae6a}.c{border-color:#8fafd6}.ch{border-color:#d0948e}
+.t::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--inkoust)}
+.qr{display:none}
+@media(min-width:800px){.qr{display:block;margin:24px 0}.qr img{width:190px;height:190px;display:block;background:#fff;image-rendering:pixelated}}
+</style>
+</head>
+<body>
+<main>
+<h1>Kvíz a soukromí</h1>
+<p class="male">Zásady ochrany osobních údajů aplikace Kvíz pro Android (cz.kviz). Platí od 18. 12. 2026.</p>
+
+<h2 style="--b:var(--zluta)">Krátce</h2>
+<p>Kvíz nemá žádný vlastní server. Vývojář od tebe nedostává žádná data, nic neprodává, nemá reklamy ani analytiku.</p>
+
+<h2 style="--b:var(--modra)">Snímek obrazovky</h2>
+<p>Obrazovka se vyfotí jen ve chvíli, kdy podržíš tlačítko hlasitosti. Snímek jde šifrovaným spojením přímo AI službě, kterou si v appce vybereš (Google Gemini, Anthropic Claude nebo OpenAI ChatGPT), a to s tvým vlastním klíčem. Když máš zapnutou zálohu a vybraná AI neodpoví, dostane snímek jiná AI, ke které máš uložený klíč. Kvíz snímky v telefonu neukládá.</p>
+<p>Co se se snímkem děje u AI služby, řídí její pravidla: <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>. S bezplatným klíčem Gemini může Google snímky použít ke zlepšování svých modelů, proto nefoť nic osobního.</p>
+
+<h2 style="--b:var(--ruzova)">Služba usnadnění</h2>
+<p>Kvíz používá službu usnadnění (AccessibilityService) jen ke dvěma věcem: pozná podržení tlačítek hlasitosti a pořídí snímek obrazovky. Text na obrazovce nečte a nic dalšího přes ni nezjišťuje. Než ji zapneš, appka to sama vysvětlí a požádá o souhlas.</p>
+
+<h2 style="--b:var(--oranzova)">Co zůstává v telefonu</h2>
+<ul>
+<li><span class="k">1</span><span><strong>Klíče k AI:</strong> jen v soukromém úložišti appky, záloha appky je vypnutá.</span></li>
+<li><span class="k">2</span><span><strong>Uložené otázky</strong> (jen když si ukládání zapneš): znění otázek a odpovědí k procvičování. Smažeš je v appce nebo odinstalováním.</span></li>
+<li><span class="k">3</span><span><strong>Nastavení a počítadlo dotazů</strong> pro přehled spotřeby.</span></li>
+</ul>
+
+<h2 style="--b:var(--modra)">Jiné spojení</h2>
+<p>Jednou denně si appka stáhne kurz dolaru z ČNB (cnb.cz), aby útratu ukázala v korunách. Verze stažená z této stránky se navíc po otevření podívá sem, jestli není nová verze. Ani jedno neposílá nic o tobě.</p>
+
+<h2 style="--b:var(--zluta)">Věk</h2>
+<p>Klíče k AI službám jsou podle jejich pravidel jen pro lidi od 18 let.</p>
+
+<h2 style="--b:var(--ruzova)">Kontakt</h2>
+<p>Napiš na e-mail vývojáře uvedený u aplikace v Google Play. Změny těchto zásad budou na této stránce.</p>
+<p class="male"><a href="./">Zpět na Kvíz</a></p>
+</main>
+</body>
+</html>
